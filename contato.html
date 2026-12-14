@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+        integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Agendar Sessão | Alexsandra Clemente — Psicóloga Clínica</title>
+    <meta name="description"
+        content="Agende sua sessão de psicoterapia presencial em Araraquara ou online com a psicóloga Alexsandra Clemente (CRP 95766).">
+    <meta name="keywords"
+        content="Agendar sessão psicóloga, Psicóloga Araraquara WhatsApp, Alexsandra Clemente contato, Terapia Online, Consultório São Geraldo Araraquara">
+    <meta property="og:title" content="Agendar Sessão | Alexsandra Clemente">
+    <meta property="og:description"
+        content="Dê o primeiro passo para cuidar da sua saúde emocional. Escolha o melhor horário para iniciar seu acompanhamento.">
+    <meta property="og:type" content="website">
+</head>
+
+<body>
+    <header style="background-image: url('img/img/banner-contato-alexsandra.jpg'); background-position: center; background-size: cover;">
+        <div class="container">
+            <nav>
+                <a href="index.html">
+                    <img src="img/img/logo-alexsandra.svg" alt="Logo Alexsandra Clemente - Psicóloga Clínica">
+                </a>
+                <ul class="ul">
+                    <a href="index.html">Home</a>
+                    <a href="sobre.html">Sobre Mim</a>
+                    <a href="servicos.html">Áreas de Atuação</a>
+                    <a class="btn" href="contato.html">Agendar Sessão</a>
+                    <div class="close-icon" onclick="closeMenu()">
+                        <i class="fa fa-times-circle"></i>
+                    </div>
+                </ul>
+                <div class="menu-icon" onclick="openMenu()">
+                    <i class="fa fa-bars"></i>
+                </div>
+            </nav>
+
+            <section class="banner">
+                <div class="banner-text">
+                    <h1>AGENDAR SESSÃO</h1>
+                    <p>Dê o primeiro passo para cuidar da sua saúde emocional. Escolha o melhor horário para iniciar seu
+                        acompanhamento com tranquilidade e sigilo.</p>
+                </div>
+            </section>
+        </div>
+    </header>
+
+    <section class="contato">
+        <div class="container">
+            <div class="mapa">
+                <iframe
+                    src="https://maps.google.com/maps?q=Av.%20Prof.%20Jorge%20Corr%C3%AAa,%201691%20-%20S%C3%A3o%20Geraldo,%20Araraquara%20-%20SP,%2014801-230&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="460" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="Localização do Consultório de Alexsandra Clemente"></iframe>
+            </div>
+
+            <div class="contato-info">
+                <div class="left-side">
+                    <div>
+                        <i class="fa fa-map-marker"></i>
+                        <p>Av. Prof. Jorge Corrêa, 1691<br>São Geraldo, Araraquara - SP, 14801-230</p>
+                    </div>
+                    <div>
+                        <i class="fa fa-envelope"></i>
+                        <p><a href="mailto:alexsandrapsico@yahoo.com">alexsandrapsico@yahoo.com</a></p>
+                    </div>
+                    <div>
+                        <i class="fa fa-whatsapp"></i>
+                        <p><a href="https://wa.me/5516988154180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20sess%C3%B5es%20de%20psicoterapia."
+                                target="_blank" rel="noopener noreferrer">(16) 98815-4180 (WhatsApp)</a></p>
+                    </div>
+                    <div>
+                        <i class="fa fa-instagram"></i>
+                        <p><a href="https://www.instagram.com/alexsandrapsico?knvt=dXYwd3g5dnZqeGJ5"
+                                target="_blank" rel="noopener noreferrer">@alexsandrapsico</a></p>
+                    </div>
+                </div>
+
+                <div class="right-side">
+                    <form id="formulario-contato" onsubmit="enviarFormWhatsApp(event)">
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                        <input type="text" id="contato" placeholder="Seu melhor e-mail ou WhatsApp" required>
+                        <input type="text" id="assunto"
+                            placeholder="Assunto (Ex: Sessão Presencial, Terapia Online ou Dúvida)" required>
+                        <textarea id="mensagem" cols="30" rows="8"
+                            placeholder="Conte brevemente como posso ajudar ou sua preferência de horário"
+                            required></textarea>
+                        <button type="submit" class="btn"><i class="fa fa-whatsapp"></i> Solicitar Agendamento</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="img/img/logo-alexsandra.svg" alt="Logo Alexsandra Clemente" class="footer-logo">
+                    <p>Cuidando da sua saúde emocional com acolhimento, ética e escuta qualificada.</p>
+                    <div class="links">
+                        <a href="https://wa.me/5516988154180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20agendamento%20de%20sess%C3%B5es%20de%20psicoterapia."
+                            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/alexsandrapsico?knvt=dXYwd3g5dnZqeGJ5"
+                            target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                        <a href="mailto:alexsandrapsico@yahoo.com" aria-label="E-mail"><i class="fa fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Agendamento</h4>
+                    <p><i class="fa fa-whatsapp"></i> <a href="https://wa.me/5516988154180" target="_blank" rel="noopener noreferrer">(16) 98815-4180</a></p>
+                    <p><i class="fa fa-envelope"></i> <a href="mailto:alexsandrapsico@yahoo.com">alexsandrapsico@yahoo.com</a></p>
+                    <p><i class="fa fa-map-marker"></i> Av. Prof. Jorge Corrêa, 1691 - São Geraldo<br>Araraquara - SP, CEP 14801-230</p>
+                    <p><i class="fa fa-laptop"></i> Atendimento Presencial e Online</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Alexsandra Clemente — Psicóloga Clínica | CRP: 95766</p>
+                <p>Desenvolvido por DaVinci7</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
